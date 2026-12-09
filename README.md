@@ -16,7 +16,17 @@
 
 ## 安装
 
-先装 Magpie（<https://usemagpie.ai>），然后：
+先装 Magpie（<https://usemagpie.ai>），然后二选一。
+
+**A. 直接下载（不装 git）**
+
+到 [Releases](https://github.com/wangning368/magpie-musicbuddy/releases/latest) 下 `magpie-musicbuddy-v0.1.1.zip`，解压到任意目录，然后：
+
+```powershell
+magpie plugin add "解压出来的目录"
+```
+
+**B. 从源码**
 
 ```powershell
 git clone https://github.com/wangning368/magpie-musicbuddy.git
