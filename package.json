@@ -1,26 +1,43 @@
-{
-  "name": "magpie-musicbuddy",
-  "version": "0.1.1",
-  "description": "MusicBuddy (musicbuddy.cn, Tencent Music) provider plugin for Magpie and OpenCode: WeChat QR sign-in, live model list, streamed replies, daily points check-in",
-  "type": "module",
-  "main": "./opencode.mjs",
-  "exports": { ".": "./opencode2.mjs" },
-  "files": ["index.mjs", "opencode.mjs", "opencode2.mjs", "README.md", "LICENSE"],
-  "keywords": [
-    "opencode",
-    "opencode-plugin",
-    "magpie",
-    "magpie-plugin",
-    "musicbuddy",
-    "tencent-music",
-    "provider"
-  ],
-  "license": "MIT",
-  "engines": { "node": ">=22" },
-  "scripts": { "test": "bun test" },
-  "magpie": {
-    "name": "MusicBuddy",
-    "icon": "https://www.musicbuddy.cn/favicon.ico",
-    "maxConcurrency": 3
-  }
+﻿{
+    "name":  "magpie-musicbuddy",
+    "version":  "0.1.1",
+    "description":  "MusicBuddy (musicbuddy.cn, Tencent Music) provider plugin for Magpie and OpenCode: WeChat QR sign-in, live model list, streamed replies, daily points check-in",
+    "type":  "module",
+    "main":  "./opencode.mjs",
+    "exports":  {
+                    ".":  "./opencode2.mjs"
+                },
+    "files":  [
+                  "index.mjs",
+                  "opencode.mjs",
+                  "opencode2.mjs",
+                  "README.md",
+                  "LICENSE"
+              ],
+    "keywords":  [
+                     "opencode",
+                     "opencode-plugin",
+                     "magpie",
+                     "magpie-plugin",
+                     "musicbuddy",
+                     "tencent-music",
+                     "provider"
+                 ],
+    "license":  "MIT",
+    "engines":  {
+                    "node":  "\u003e=22"
+                },
+    "scripts":  {
+                    "test":  "bun test"
+                },
+    "magpie":  {
+                   "name":  "MusicBuddy",
+                   "icon":  "https://www.musicbuddy.cn/favicon.ico",
+                   "maxConcurrency":  3
+               },
+    "repository":  {
+                       "type":  "git",
+                       "url":  "git+https://github.com/wangning051203-sys/magpie-musicbuddy.git"
+                   },
+    "homepage":  "https://github.com/wangning051203-sys/magpie-musicbuddy#readme"
 }
